@@ -1,0 +1,45 @@
+/* Global design system ──────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --c-bg:       #04060f;
+  --c-surface:  #0d0d1a;
+  --c-cyan:     #00d4ff;
+  --c-red:      #e94560;
+  --c-gold:     #f5a623;
+  --c-green:    #00e676;
+  --c-purple:   #7c3aed;
+  --c-text:     #e2e8f0;
+  --c-muted:    rgba(148, 163, 184, 0.55);
+  --font-game:  'Rajdhani', 'Segoe UI', system-ui, sans-serif;
+  --font-ui:    'Inter', system-ui, sans-serif;
+  --font-mono:  'Courier New', Courier, monospace;
+}
+
+body {
+  background: var(--c-bg);
+  overflow: hidden;
+  font-family: var(--font-ui);
+  color: var(--c-text);
+}
+
+/* Connecting screen */
+.status-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background: var(--c-bg);
+  font-family: var(--font-game);
+  color: var(--c-muted);
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
